@@ -117,7 +117,7 @@ span.before-after {
  h2.head-text {
 
     background: linear-gradient(to right, #9514FB, #A953D8, #EC914A);
-    -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 
 }
@@ -165,11 +165,11 @@ div.inner span.heart:hover {
     color: red;
 }
 
-div.inner .w-100 {
+div.inner .scale-s {
     transition: transform 0.3s ease;
 }
 
-div.inner:hover .w-100 {
+div.inner:hover .scale-s {
     transform: scale(1.05, 1.05);
 
 }
@@ -195,4 +195,46 @@ section.featured button.btn {
 
 section.featured button.btn:hover {
     background-color: #AD48FF;
+}
+/* end sec */
+
+/* services sec */
+
+section.services div.container-fluid ul.nav{
+    width: fit-content;
+    margin-inline: auto;
+}
+section.services div.container-fluid ul.nav button.active{
+    color: var(--main-color); 
+    background-color:#F5F3FF ;
+}
+section.services div.container-fluid ul.nav button{
+    padding: 20px 40px;
+    color: var(--main-color);
+    font-size: large;
+    font-weight: bolder;
+}
+
+section.services div.inner div.icon{
+    background-color:#EDE9FE ;
+    color: #7F22FE;
+}
+
+
+
+section.services div.inner button {
+    background-color: var(--main-color);
+    transition: color 0.3s;
+    
+}
+section.services div.inner button:hover{
+    background-color:#5019b0d4;
+}
+section.services div.inner div.pos{
+    bottom: -38%;
+    left: -5%;
+    z-index: 434;
+}
+section.services div.inner div.pos span{
+    color: var(--main-color);
 }
