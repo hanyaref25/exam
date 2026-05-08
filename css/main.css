@@ -1,0 +1,198 @@
+/* global */
+
+:root {
+    --main-color: #7D3BED;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: EXO, sans-serif;
+}
+
+/* navbar */
+.navbar .navbar-brand h1 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.nav-link {
+    position: relative;
+    padding-inline: 0px;
+    margin-inline: 10px;
+}
+
+nav.navbar ul.navbar-nav a.active {
+    color: var(--main-color);
+}
+
+.nav-link::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: 1.5px;
+    background-color: var(--main-color);
+    transition: 0.3s;
+}
+
+nav.navbar ul.navbar-nav a.active::before {
+    width: 90%;
+}
+
+.nav-link:hover::before {
+    width: 90%;
+
+}
+
+.nav-link:hover {
+    color: var(--main-color);
+}
+
+@media (max-width: 990px) {
+
+    .nav-link::before {
+        display: none;
+    }
+
+    .nav-link:hover {
+        color: var(--main-color);
+        background: #eee;
+        border-radius: 5px;
+    }
+
+    /* end nav */
+
+}
+
+
+/* home sec */
+header .hero {
+    background-image: linear-gradient(to right, #7c3bed9a, #7c3bed9a), url(../image/header.png);
+    background-size: cover;
+    background-position: center;
+}
+
+header .hero div.d-grid button {
+    background-color: var(--main-color);
+    color: white;
+}
+
+/*end hone sec  */
+
+/* Featured sec */
+span.before-after {
+    position: relative;
+    color: var(--main-color);
+    border: solid 2px #DDD6FF;
+    color: #8108E7;
+}
+
+.before-after::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: -70%;
+    bottom: -3px;
+    width: 50%;
+    height: 3px;
+    background: linear-gradient(to left, #8022FE, #AD48FF, #ECDAFC);
+}
+
+.before-after::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -70%;
+    bottom: -3px;
+    width: 50%;
+    height: 3px;
+    background: linear-gradient(to right, #8022FE, #AD48FF, #ECDAFC);
+
+}
+
+ h2.head-text {
+
+    background: linear-gradient(to right, #9514FB, #A953D8, #EC914A);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+
+section.featured div.container div.avatar img {
+    width: 15%;
+    border-radius: 30px;
+}
+
+.btn-edit button {
+    padding-inline: 40px;
+}
+
+div.inner {
+    height: 700px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+div.inner span.phts {
+    background-color: #0000008a;
+    position: absolute;
+    left: 4%;
+    top: 37%;
+    z-index: 2;
+}
+
+div.inner span.short-text {
+    top: 4%;
+    left: 4%;
+    background-color: #00A63E;
+}
+
+div.inner span.heart {
+    position: absolute;
+    z-index: 2;
+    background-color: rgba(255, 255, 255, 0.617);
+    right: 4%;
+    top: 4%;
+
+}
+
+div.inner span.heart:hover {
+    color: red;
+}
+
+div.inner .w-100 {
+    transition: transform 0.3s ease;
+}
+
+div.inner:hover .w-100 {
+    transform: scale(1.05, 1.05);
+
+}
+
+section.featured div.container-fluid div.btn-edit button {
+    color: #9A34FE;
+    background-color: #EDE9FE;
+    border: #DDD6FF;
+    padding-block: 10px;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+section.featured div.container-fluid div.btn-edit button:hover {
+    background-color: #c08df252;
+}
+
+section.featured button.btn {
+    padding: 20px 50px;
+    background-color: var(--main-color);
+    color: white;
+}
+
+section.featured button.btn:hover {
+    background-color: #AD48FF;
+}
