@@ -13,10 +13,10 @@
 }
 
 /* navbar */
-.navbar .navbar-brand h1 {
+/* .navbar .navbar-brand h1 {
     font-size: 20px;
     font-weight: 600;
-}
+} */
 
 .nav-link {
     position: relative;
@@ -114,7 +114,7 @@ span.before-after {
 
 }
 
- h2.head-text {
+h2.head-text {
 
     background: linear-gradient(to right, #9514FB, #A953D8, #EC914A);
     background-clip: text;
@@ -132,7 +132,7 @@ section.featured div.container div.avatar img {
 }
 
 div.inner {
-    height: 700px;
+    /* height: 700px; */
     overflow: hidden;
     transition: all 0.3s ease;
     position: relative;
@@ -196,27 +196,30 @@ section.featured button.btn {
 section.featured button.btn:hover {
     background-color: #AD48FF;
 }
+
 /* end sec */
 
 /* services sec */
 
-section.services div.container-fluid ul.nav{
+section.services div.container ul.nav {
     width: fit-content;
     margin-inline: auto;
 }
-section.services div.container-fluid ul.nav button.active{
-    color: var(--main-color); 
-    background-color:#F5F3FF ;
-}
-section.services div.container-fluid ul.nav button{
-    padding: 20px 40px;
+
+section.services div.container ul.nav button.active {
     color: var(--main-color);
+    background-color: #F5F3FF;
+}
+
+section.services div.container ul.nav button {
+    padding: 20px 40px;
+    color: rgba(0, 0, 0, 0.701);
     font-size: large;
     font-weight: bolder;
 }
 
-section.services div.inner div.icon{
-    background-color:#EDE9FE ;
+section.services div.inner div.icon {
+    background-color: #EDE9FE;
     color: #7F22FE;
 }
 
@@ -225,16 +228,113 @@ section.services div.inner div.icon{
 section.services div.inner button {
     background-color: var(--main-color);
     transition: color 0.3s;
-    
+
 }
-section.services div.inner button:hover{
-    background-color:#5019b0d4;
+
+section.services div.inner button:hover {
+    background-color: #5019b0d4;
 }
-section.services div.inner div.pos{
-    bottom: -38%;
-    left: -5%;
-    z-index: 434;
+
+section.services div.position-relative div.ticket-left {
+    bottom: -64px;
+    left: -6%;
+    z-index: 4;
+    transform: translate(-50%, -50%);
 }
-section.services div.inner div.pos span{
+
+section.services div.ticket-left span {
     color: var(--main-color);
+}
+
+section.services div.ticket-right {
+    bottom: -64px;
+    right: -5%;
+    z-index: 4;
+    transform: translate(-50%, -50%);
+}
+
+
+
+
+/* faq seec */
+section.faq div.accordion div.accordion-item {
+    margin-bottom: 20px !important;
+    /* border: none; */
+    border-radius: 10px;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.056);
+
+}
+
+
+section.faq div.accordion button {
+    border-radius: 10px !important;
+    padding-block: 20px;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.056);
+
+    /* background-color: var(--main-color) !important; */
+}
+
+section.faq div.accordion button:not(.collapse) {
+    background-color: white;
+}
+
+
+/* end sec */
+
+/* contact sec */
+
+section#contact div.inner-contact div.icon{
+    background-color: #9A34FE;
+    width: fit-content;
+
+}
+section#contact div.inner-contact a{
+    color:#9A34FE ;
+}
+
+section#contact div.inner-contact{
+    transition: all 0.3s;
+}
+section#contact div.inner-contact:hover{
+    transform: translateY(-5px);
+    
+    border-color:#8108E7 !important;
+}
+section#contact div.inner-location div.icon{
+    background:linear-gradient(to left ,#F28876 , #E451DF) ;
+}
+section#contact div.inner-location span{
+    color: #E60076;
+}
+section#contact div.inner-contact div.icon{
+    transition: transform 0.3s;
+}
+section#contact div.inner-contact:hover div.icon{
+    transform: scale(1.1,1.1);
+}
+div.icons-contact div.bg-color{
+    background-color: #A24AFC;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+div.icons-contact div.bg-color:hover{
+    transform: scale(1.1,1.1);
+    opacity: 10;
+}
+
+/* end sec */
+
+/* footer */
+footer{
+    background: linear-gradient(to right , #4E1798,#59178C);
+}
+
+footer div.icons-footer a{
+    background-color: #682E99;
+    transition: all 0.3s;
+
+}
+footer div.icons-footer a:hover{
+    transform: scale(1.5,1.5);
+    background-color: #ad66e7ab;
 }
