@@ -52,6 +52,19 @@ nav.navbar ul.navbar-nav a.active::before {
     color: var(--main-color);
 }
 
+/* dropdown menu */
+ul.dropdown-menu {
+    min-width: 900px;
+    width: 95vw;
+    max-width: 900px;
+    white-space: normal;
+}
+
+/* ul.dropdown-menu div.poplar div.row div.bg-img{
+    background: linear-gradient(to right , #8022FE, #8022FE);
+    z-index: 23455;
+} */
+
 @media (max-width: 990px) {
 
     .nav-link::before {
@@ -253,6 +266,16 @@ section.services div.ticket-right {
     transform: translate(-50%, -50%);
 }
 
+/* testmonial sec */
+section#testimonials {
+    background-image: linear-gradient(to right, #4F1797, #59178C);
+}
+
+section#testimonials div.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+}
+
 
 
 
@@ -283,58 +306,67 @@ section.faq div.accordion button:not(.collapse) {
 
 /* contact sec */
 
-section#contact div.inner-contact div.icon{
+section#contact div.inner-contact div.icon {
     background-color: #9A34FE;
     width: fit-content;
 
 }
-section#contact div.inner-contact a{
-    color:#9A34FE ;
+
+section#contact div.inner-contact a {
+    color: #9A34FE;
 }
 
-section#contact div.inner-contact{
+section#contact div.inner-contact {
     transition: all 0.3s;
 }
-section#contact div.inner-contact:hover{
+
+section#contact div.inner-contact:hover {
     transform: translateY(-5px);
-    
-    border-color:#8108E7 !important;
+
+    border-color: #8108E7 !important;
 }
-section#contact div.inner-location div.icon{
-    background:linear-gradient(to left ,#F28876 , #E451DF) ;
+
+section#contact div.inner-location div.icon {
+    background: linear-gradient(to left, #F28876, #E451DF);
 }
-section#contact div.inner-location span{
+
+section#contact div.inner-location span {
     color: #E60076;
 }
-section#contact div.inner-contact div.icon{
+
+section#contact div.inner-contact div.icon {
     transition: transform 0.3s;
 }
-section#contact div.inner-contact:hover div.icon{
-    transform: scale(1.1,1.1);
+
+section#contact div.inner-contact:hover div.icon {
+    transform: scale(1.1, 1.1);
 }
-div.icons-contact div.bg-color{
+
+div.icons-contact div.bg-color {
     background-color: #A24AFC;
     transition: transform 0.3s;
     cursor: pointer;
 }
-div.icons-contact div.bg-color:hover{
-    transform: scale(1.1,1.1);
+
+div.icons-contact div.bg-color:hover {
+    transform: scale(1.1, 1.1);
     opacity: 10;
 }
 
 /* end sec */
 
 /* footer */
-footer{
-    background: linear-gradient(to right , #4E1798,#59178C);
+footer {
+    background: linear-gradient(to right, #4E1798, #59178C);
 }
 
-footer div.icons-footer a{
+footer div.icons-footer a {
     background-color: #682E99;
     transition: all 0.3s;
 
 }
-footer div.icons-footer a:hover{
-    transform: scale(1.5,1.5);
+
+footer div.icons-footer a:hover {
+    transform: scale(1.5, 1.5);
     background-color: #ad66e7ab;
 }
